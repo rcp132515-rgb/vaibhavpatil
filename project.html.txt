@@ -1,0 +1,19 @@
+<html>
+<head>
+<tital> list tag</tital>
+</head>
+<body>
+<h2> order list<h2>
+<ol>
+ 
+ <li> marathi </li>
+ <li> hindi </li>
+ <li> english</li>
+ <li> mathmatics</li>
+ <li> scince </li>
+ <li> information technalogy </li>
+ <li> history </li>
+ <li> geography </li>
+ 
+</body>
+</html>
